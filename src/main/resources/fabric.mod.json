@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "run",
+  "version": "${version}",
+  "name": "RUN",
+  "description": "Psychological stalker horror mod with Paranoia Eyes HUD and look-triggered chase AI.",
+  "authors": ["Heidi Seckman"],
+  "contact": {
+    "homepage": "https://github.io",
+    "sources": "https://github.com"
+  },
+  "license": "MIT",
+  "icon": "assets/run/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "io.github.heidiseckman.run.RUN"
+    ],
+    "client": [
+      "io.github.heidiseckman.run.RunClient"
+    ]
+  },
+  "mixins": [
+    "run.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
